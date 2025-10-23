@@ -1,6 +1,6 @@
 # mitm_relay — SOCKS Wrapper for Windows
 
-A small compatibility wrapper and README for **jrmdev/mitm_relay** that makes the tool easy to use from Windows with proxy-redirection tools that only understand **SOCKS** (for example: Proxifier, ProxyInject). This fork does **not** change the original mitm_relay logic — it adds a lightweight SOCKS5 listener that accepts redirected connections from Windows apps and forwards them into mitm_relay relays so Burp (or any HTTP interception proxy) can inspect the traffic.
+A small compatibility wrapper] **jrmdev/mitm_relay** that makes the tool easy to use from Windows with proxy-redirection tools that only understand **SOCKS** (for example: Proxifier, ProxyInject). This fork does **not** change the original mitm_relay logic — it adds a lightweight SOCKS5 listener that accepts redirected connections from Windows apps and forwards them into mitm_relay relays.
 
 > Upstream: [https://github.com/jrmdev/mitm_relay](https://github.com/jrmdev/mitm_relay)
 
