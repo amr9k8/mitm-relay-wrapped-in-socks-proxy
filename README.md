@@ -8,14 +8,12 @@ A small compatibility wrapper] **jrmdev/mitm_relay** that makes the tool easy to
 
 ## Why this wrapper
 
-`mitm_relay` is a great hack to MiTM arbitrary TCP/UDP protocols by wrapping messages inside HTTP POSTs and forwarding them to an HTTP interception proxy (Burp). Many Windows-only thick-client apps cannot be configured to use an HTTP proxy directly, and popular Windows proxy-redirection tools (Proxifier, ProxyInject) only redirect to SOCKS proxies. This wrapper fills that gap by exposing a local SOCKS5 endpoint that those tools can redirect to.
+`mitm_relay` is a great hack to MiTM arbitrary TCP/UDP protocols by wrapping messages inside HTTP POSTs and forwarding them to an HTTP interception proxy (Burp). Many Windows-only thick-client apps cannot be configured to use an raw tcp proxy directly, and popular Windows proxy-redirection tools (Proxifier, ProxyInject) only redirect to SOCKS/HTTP proxies. This wrapper fills that gap by exposing a local SOCKS5 endpoint that those tools can redirect to.
 
 
 ## What changed / what’s included
 
 * `mitm_relay_socks.py` — a tiny SOCKS5 server that forwards incoming connections to mitm_relay relay ports. Works for both TCP (main use-case) and basic UDP tunneling if required.
-* `README-windows.md` — usage notes and examples for Windows + Proxifier / ProxyInject.
-* Minor helper script `start_all.bat` — convenience batch file to launch mitm_relay + socks wrapper on Windows (optional).
 
 The core `mitm_relay.py` is left intact and compatible with the upstream project. This wrapper simply lets Windows apps talk to mitm_relay via SOCKS.
 
