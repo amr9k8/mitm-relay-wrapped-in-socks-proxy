@@ -13,9 +13,7 @@ A small compatibility wrapper] **jrmdev/mitm_relay** that makes the tool easy to
 
 ## What changed / what’s included
 
-* `mitm_relay_socks.py` — a tiny SOCKS5 server that forwards incoming connections to mitm_relay relay ports. Works for both TCP (main use-case) and basic UDP tunneling if required.
-
-The core `mitm_relay.py` is left intact and compatible with the upstream project. This wrapper simply lets Windows apps talk to mitm_relay via SOCKS.
+* `mitm_relay_socks.py` —  This wrapper simply lets Windows apps talk to mitm_relay via SOCKS.
 
 ---
 
